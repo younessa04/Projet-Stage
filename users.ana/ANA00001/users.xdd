@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<ANALYSE GenNum="1" VersionStructure="2" RepertoireDefaut=""><CONNEXION Nom="MaConnexion1" Type="6"><SOURCE>localhost:3306</SOURCE><USER>root</USER><MDP/><DB>gestion_pfe</DB><INFOS_ETENDUES>;Initial Catalog=gestion_pfe</INFOS_ETENDUES></CONNEXION><CONNEXION Nom="MaConnexion2" Type="6"><SOURCE>localhost</SOURCE><USER>root</USER><MDP/><DB>gestion_pfe</DB><INFOS_ETENDUES>;Initial Catalog=gestion_pfe</INFOS_ETENDUES></CONNEXION></ANALYSE>

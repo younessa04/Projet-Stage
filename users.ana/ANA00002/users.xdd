@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<ANALYSE GenNum="2" VersionStructure="2" RepertoireDefaut=""><CONNEXION Nom="connexion" Type="6"><SOURCE>localhost</SOURCE><USER>root</USER><MDP/><DB>gestion_pfe</DB><INFOS_ETENDUES>;Initial Catalog=gestion_pfe</INFOS_ETENDUES></CONNEXION></ANALYSE>
