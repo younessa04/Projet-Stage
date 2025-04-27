@@ -1,0 +1,11 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+departements		TAR	12	new record size: 12
+departements		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
+departements		FCNX+	MyConnection2	
+etudiants		TAR	60	new record size: 60
+etudiants		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
+etudiants		FCNX+	MyConnection2	
+roles		TAR	12	new record size: 12
+roles		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
+roles		FCNX+	MyConnection2	
+MyConnection2		CNX+		

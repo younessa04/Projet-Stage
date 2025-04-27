@@ -1,0 +1,6 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+user		NFI		new data file
+MyConnection1		CNX+		
+MyConnection2		CNX+		
+MyConnection3		CNX+		
+MyConnection4		CNX+		

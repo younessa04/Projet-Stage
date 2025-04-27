@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<ANALYSE GenNum="1" VersionStructure="2" RepertoireDefaut=""><CONNEXION Nom="MyConnection1" Type="17"><SOURCE>C:\Users\Mohammed\Desktop\SDIA\pfe\PFE_DB</SOURCE><USER/><MDP/><DB>PFE_DB</DB><INFOS_ETENDUES>;Initial Catalog=PFE_DB;Initial Catalog=PFE_DB</INFOS_ETENDUES></CONNEXION></ANALYSE>
