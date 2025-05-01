@@ -1,0 +1,27 @@
+//MO000-001.TXT ANA00000 TO ANA00001
+Administrateur		NFI		nouveau fichier de données
+Association_Etudiant_Sujet		NFI		nouveau fichier de données
+Calendrier		NFI		nouveau fichier de données
+ChefDepartement		NFI		nouveau fichier de données
+Encadrant		NFI		nouveau fichier de données
+Entreprise		NFI		nouveau fichier de données
+Etudiant		NFI		nouveau fichier de données
+Messages		NFI		nouveau fichier de données
+OffreStage		NFI		nouveau fichier de données
+Rapport		NFI		nouveau fichier de données
+Statistique		NFI		nouveau fichier de données
+Sujet		NFI		nouveau fichier de données
+Utilisateur		NFI		nouveau fichier de données
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Sujet_Association_Etudiant_Sujet		NWL	Sujet (idSujet) et Association_Etudiant_Sujet (idSujet)	Nouvelle liaison entre les fichiers de données Sujet (idSujet) et Association_Etudiant_Sujet (idSujet)
+Etudiant_Association_Etudiant_Sujet		NWL	Etudiant (idEtudiant) et Association_Etudiant_Sujet (idEtudiant)	Nouvelle liaison entre les fichiers de données Etudiant (idEtudiant) et Association_Etudiant_Sujet (idEtudiant)
+Sujet_Calendrier		NWL	Sujet (idSujet) et Calendrier (idSujet)	Nouvelle liaison entre les fichiers de données Sujet (idSujet) et Calendrier (idSujet)
+Utilisateur_ChefDepartement		NWL	Utilisateur (idUtilisateur) et ChefDepartement (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et ChefDepartement (idUtilisateur)
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+ChefDepartement_OffreStage		NWL	ChefDepartement (idChefDepartement) et OffreStage (idChefDepartement)	Nouvelle liaison entre les fichiers de données ChefDepartement (idChefDepartement) et OffreStage (idChefDepartement)
+Entreprise_OffreStage		NWL	Entreprise (idEntreprise) et OffreStage (idEntreprise)	Nouvelle liaison entre les fichiers de données Entreprise (idEntreprise) et OffreStage (idEntreprise)
+Sujet_Rapport		NWL	Sujet (idSujet) et Rapport (idSujet)	Nouvelle liaison entre les fichiers de données Sujet (idSujet) et Rapport (idSujet)
+Etudiant_Rapport		NWL	Etudiant (idEtudiant) et Rapport (idEtudiant)	Nouvelle liaison entre les fichiers de données Etudiant (idEtudiant) et Rapport (idEtudiant)
+Encadrant_Sujet		NWL	Encadrant (idEncadrant) et Sujet (idEncadrant)	Nouvelle liaison entre les fichiers de données Encadrant (idEncadrant) et Sujet (idEncadrant)
+MaConnexion1		CNX+		
