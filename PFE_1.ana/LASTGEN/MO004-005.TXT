@@ -1,0 +1,9 @@
+//MO004-005.TXT ANA00004 TO ANA00005
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Administrateur (idUtilisateur) data files
+Utilisateur_ChefDepartement		NWL	Utilisateur (idUtilisateur) and ChefDepartement (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and ChefDepartement (idUtilisateur) data files
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Encadrant (idUtilisateur) data files
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Etudiant (idUtilisateur) data files
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)
+Utilisateur_ChefDepartement		DEL	Utilisateur (idUtilisateur) and ChefDepartement (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and ChefDepartement (idUtilisateur)
+Utilisateur_Encadrant		DEL	Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)
+Utilisateur_Etudiant		DEL	Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)

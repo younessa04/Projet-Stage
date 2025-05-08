@@ -1,0 +1,30 @@
+//MO002-003.TXT ANA00002 TO ANA00003
+departements		FCNX+	MyConnection1	
+etudiants		FCNX+	MyConnection1	
+roles		FCNX+	MyConnection1	
+Administrateur		NFI		new data file
+Association_Etudiant_Sujet		NFI		new data file
+Calendrier		NFI		new data file
+ChefDepartement		NFI		new data file
+Encadrant		NFI		new data file
+Entreprise		NFI		new data file
+Etudiant		NFI		new data file
+Messages		NFI		new data file
+OffreStage		NFI		new data file
+Rapport		NFI		new data file
+Statistique		NFI		new data file
+Sujet		NFI		new data file
+Utilisateur		NFI		new data file
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Administrateur (idUtilisateur) data files
+Sujet_Association_Etudiant_Sujet		NWL	Sujet (idSujet) and Association_Etudiant_Sujet (idSujet)	New link between the Sujet (idSujet) and Association_Etudiant_Sujet (idSujet) data files
+Etudiant_Association_Etudiant_Sujet		NWL	Etudiant (idEtudiant) and Association_Etudiant_Sujet (idEtudiant)	New link between the Etudiant (idEtudiant) and Association_Etudiant_Sujet (idEtudiant) data files
+Sujet_Calendrier		NWL	Sujet (idSujet) and Calendrier (idSujet)	New link between the Sujet (idSujet) and Calendrier (idSujet) data files
+Utilisateur_ChefDepartement		NWL	Utilisateur (idUtilisateur) and ChefDepartement (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and ChefDepartement (idUtilisateur) data files
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Encadrant (idUtilisateur) data files
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Etudiant (idUtilisateur) data files
+ChefDepartement_OffreStage		NWL	ChefDepartement (idChefDepartement) and OffreStage (idChefDepartement)	New link between the ChefDepartement (idChefDepartement) and OffreStage (idChefDepartement) data files
+Entreprise_OffreStage		NWL	Entreprise (idEntreprise) and OffreStage (idEntreprise)	New link between the Entreprise (idEntreprise) and OffreStage (idEntreprise) data files
+Sujet_Rapport		NWL	Sujet (idSujet) and Rapport (idSujet)	New link between the Sujet (idSujet) and Rapport (idSujet) data files
+Etudiant_Rapport		NWL	Etudiant (idEtudiant) and Rapport (idEtudiant)	New link between the Etudiant (idEtudiant) and Rapport (idEtudiant) data files
+Encadrant_Sujet		NWL	Encadrant (idEncadrant) and Sujet (idEncadrant)	New link between the Encadrant (idEncadrant) and Sujet (idEncadrant) data files
+MyConnection1		CNX+		
