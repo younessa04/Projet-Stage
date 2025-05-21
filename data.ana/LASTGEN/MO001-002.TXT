@@ -1,0 +1,11 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+Affectation_Offre		NFI		nouveau fichier de données
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+OffreStage_Affectation_Offre		NWL	OffreStage (idOffreStage) et Affectation_Offre (idOffreStage)	Nouvelle liaison entre les fichiers de données OffreStage (idOffreStage) et Affectation_Offre (idOffreStage)
+Etudiant_Affectation_Offre		NWL	Etudiant (idEtudiant) et Affectation_Offre (idEtudiant)	Nouvelle liaison entre les fichiers de données Etudiant (idEtudiant) et Affectation_Offre (idEtudiant)
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		DEL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		DEL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+MaConnexion1		CNX+		

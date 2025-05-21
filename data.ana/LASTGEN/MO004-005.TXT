@@ -1,0 +1,43 @@
+//MO004-005.TXT ANA00004 TO ANA00005
+Administrateur		TAR	8	nouvelle taille enregistrement : 8
+Administrateur		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Administrateur		FCNX+	MaConnexion3	
+Association_Etudiant_Sujet		TAR	16	nouvelle taille enregistrement : 16
+Association_Etudiant_Sujet		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Association_Etudiant_Sujet		FCNX+	MaConnexion3	
+Calendrier		TAR	33	nouvelle taille enregistrement : 33
+Calendrier		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Calendrier		FCNX+	MaConnexion3	
+Encadrant		TAR	20	nouvelle taille enregistrement : 20
+Encadrant		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Encadrant		FCNX+	MaConnexion3	
+Entreprise		TAR	483	nouvelle taille enregistrement : 483
+Entreprise		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Entreprise		FCNX+	MaConnexion3	
+Etudiant		TAR	32	nouvelle taille enregistrement : 32
+Etudiant		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Etudiant		FCNX+	MaConnexion3	
+Messages		TAR	32	nouvelle taille enregistrement : 32
+Messages		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Messages		FCNX+	MaConnexion3	
+OffreStage		TAR	269	nouvelle taille enregistrement : 269
+OffreStage		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+OffreStage		FCNX+	MaConnexion3	
+Rapport		TAR	45	nouvelle taille enregistrement : 45
+Rapport		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Rapport		FCNX+	MaConnexion3	
+Statistique		TAR	20	nouvelle taille enregistrement : 20
+Statistique		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Statistique		FCNX+	MaConnexion3	
+Sujet		TAR	40	nouvelle taille enregistrement : 40
+Sujet		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Sujet		FCNX+	MaConnexion3	
+Utilisateur		TAR	44	nouvelle taille enregistrement : 44
+Utilisateur		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Utilisateur		FCNX+	MaConnexion3	
+Affectation_Offre		TAR	12	nouvelle taille enregistrement : 12
+Affectation_Offre		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Affectation_Offre		FCNX+	MaConnexion3	
+Domaine		NFI		nouveau fichier de données
+MaConnexion2		CNX+		
+MaConnexion3		CNX+		
