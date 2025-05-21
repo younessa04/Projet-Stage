@@ -1,47 +1,48 @@
-//MO006-007.TXT ANA00006 TO ANA00007
-Administrateur		TAR	8	new record size: 8
-Administrateur		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Administrateur		FCNX+	MyConnection2	
-Association_Etudiant_Sujet		TAR	16	new record size: 16
-Association_Etudiant_Sujet		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Association_Etudiant_Sujet		FCNX+	MyConnection2	
-Calendrier		TAR	33	new record size: 33
-Calendrier		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Calendrier		FCNX+	MyConnection2	
-ChefDepartement		TAR	20	new record size: 20
-ChefDepartement		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-ChefDepartement		FCNX+	MyConnection2	
-Encadrant		TAR	16	new record size: 16
-Encadrant		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Encadrant		FCNX+	MyConnection2	
-Entreprise		TAR	28	new record size: 28
-Entreprise		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Entreprise		FCNX+	MyConnection2	
-Etudiant		TAR	36	new record size: 36
-Etudiant		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Etudiant		FCNX+	MyConnection2	
-Messages		TAR	36	new record size: 36
-Messages		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Messages		FCNX+	MyConnection2	
-OffreStage		TAR	48	new record size: 48
-OffreStage		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-OffreStage		FCNX+	MyConnection2	
-Rapport		TAR	45	new record size: 45
-Rapport		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Rapport		FCNX+	MyConnection2	
-Statistique		TAR	24	new record size: 24
-Statistique		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Statistique		FCNX+	MyConnection2	
-Sujet		TAR	40	new record size: 40
-Sujet		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Sujet		FCNX+	MyConnection2	
-Utilisateur		TAR	44	new record size: 44
-Utilisateur		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Utilisateur		FCNX+	MyConnection2	
-DemandeStage		TAR	49	new record size: 49
-DemandeStage		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-DemandeStage		FCNX+	MyConnection2	
-Departement		TAR	20	new record size: 20
-Departement		TYPE		The data file type changed from HFSQL to Native Connector / Other OLE DB connector
-Departement		FCNX+	MyConnection2	
-MyConnection2		CNX+		
+//MO008-009.TXT ANA00008 TO ANA00009
+Administrateur		TAR	17	new record size: 17
+Administrateur		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Administrateur		FCNX-	MyConnection2	
+Association_Etudiant_Sujet		TAR	25	new record size: 25
+Association_Etudiant_Sujet		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Association_Etudiant_Sujet		FCNX-	MyConnection2	
+Calendrier		TAR	42	new record size: 42
+Calendrier		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Calendrier		FCNX-	MyConnection2	
+ChefDepartement		TAR	29	new record size: 29
+ChefDepartement		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+ChefDepartement		FCNX-	MyConnection2	
+Encadrant		TAR	29	new record size: 29
+Encadrant		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Encadrant		FCNX-	MyConnection2	
+Encadrant	idDepartement	RUB+		idDepartement is a new key
+Entreprise		TAR	37	new record size: 37
+Entreprise		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Entreprise		FCNX-	MyConnection2	
+Etudiant		TAR	45	new record size: 45
+Etudiant		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Etudiant		FCNX-	MyConnection2	
+Messages		TAR	45	new record size: 45
+Messages		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Messages		FCNX-	MyConnection2	
+OffreStage		TAR	58	new record size: 58
+OffreStage		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+OffreStage		FCNX-	MyConnection2	
+Rapport		TAR	54	new record size: 54
+Rapport		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Rapport		FCNX-	MyConnection2	
+Statistique		TAR	33	new record size: 33
+Statistique		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Statistique		FCNX-	MyConnection2	
+Sujet		TAR	49	new record size: 49
+Sujet		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Sujet		FCNX-	MyConnection2	
+Utilisateur		TAR	104	new record size: 104
+Utilisateur		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Utilisateur		FCNX-	MyConnection2	
+DemandeStage		TAR	59	new record size: 59
+DemandeStage		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+DemandeStage		FCNX-	MyConnection2	
+Departement		TAR	29	new record size: 29
+Departement		TYPE		The data file type changed from Native Connector / Other OLE DB connector to HFSQL
+Departement		FCNX-	MyConnection2	
+MyConnection2		CNX		
