@@ -1,0 +1,56 @@
+//MO007-008.TXT ANA00007 TO ANA00008
+Administrateur		TAR	8	nouvelle taille enregistrement : 8
+Administrateur		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Administrateur		FCNX+	MaConnexion1	
+Association_Etudiant_Sujet		TAR	16	nouvelle taille enregistrement : 16
+Association_Etudiant_Sujet		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Association_Etudiant_Sujet		FCNX+	MaConnexion1	
+Calendrier		TAR	37	nouvelle taille enregistrement : 37
+Calendrier		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Calendrier		FCNX+	MaConnexion1	
+Encadrant		TAR	20	nouvelle taille enregistrement : 20
+Encadrant		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Encadrant		FCNX+	MaConnexion1	
+Entreprise		TAR	483	nouvelle taille enregistrement : 483
+Entreprise		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Entreprise		FCNX+	MaConnexion1	
+Etudiant		TAR	32	nouvelle taille enregistrement : 32
+Etudiant		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Etudiant		FCNX+	MaConnexion1	
+Etudiant	matricule	CLE-		la rubrique matricule n'est plus une clé
+Messages		TAR	32	nouvelle taille enregistrement : 32
+Messages		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Messages		FCNX+	MaConnexion1	
+OffreStage		TAR	269	nouvelle taille enregistrement : 269
+OffreStage		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+OffreStage		FCNX+	MaConnexion1	
+Rapport		TAR	45	nouvelle taille enregistrement : 45
+Rapport		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Rapport		FCNX+	MaConnexion1	
+Statistique		TAR	20	nouvelle taille enregistrement : 20
+Statistique		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Statistique		FCNX+	MaConnexion1	
+Sujet		TAR	40	nouvelle taille enregistrement : 40
+Sujet		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Sujet		FCNX+	MaConnexion1	
+Utilisateur		TAR	44	nouvelle taille enregistrement : 44
+Utilisateur		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Utilisateur		FCNX+	MaConnexion1	
+Utilisateur	email	CLE-		la rubrique email n'est plus une clé
+Affectation_Offre		TAR	12	nouvelle taille enregistrement : 12
+Affectation_Offre		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Affectation_Offre		FCNX+	MaConnexion1	
+Domaine		TAR	12	nouvelle taille enregistrement : 12
+Domaine		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Domaine		FCNX+	MaConnexion1	
+Domaine	nomDomaine	CLE-		la rubrique nomDomaine n'est plus une clé
+Corbeille		TAR	44	nouvelle taille enregistrement : 44
+Corbeille		TYPE		Le type du fichier de données est passé de HFSQL à Connecteur Natif / Autre Connecteur OLE DB
+Corbeille		FCNX+	MaConnexion1	
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		DEL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		DEL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+MaConnexion1		CNX		

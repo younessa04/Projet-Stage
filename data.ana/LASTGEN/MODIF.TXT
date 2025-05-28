@@ -1,2 +1,9 @@
-//MO003-004.TXT ANA00003 TO ANA00004
-Domaines		FIC-	Domaines	Fichier de données supprimé Domaines
+//MO006-007.TXT ANA00006 TO ANA00007
+Corbeille		NFI		nouveau fichier de données
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		DEL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		DEL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+MaConnexion4		CNX+		
