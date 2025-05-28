@@ -1,6 +1,8 @@
-//MO001-002.TXT ANA00001 TO ANA00002
-user		NFI		new data file
-MyConnection1		CNX+		
-MyConnection2		CNX+		
-MyConnection3		CNX+		
-MyConnection4		CNX+		
+//MO003-004.TXT ANA00003 TO ANA00004
+Stage		NFI		new data file
+tache_stage		NFI		new data file
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Administrateur (idUtilisateur) data files
+Entreprise_Stage		NWL	Entreprise (idEntreprise) and Stage (idEntreprise)	New link between the Entreprise (idEntreprise) and Stage (idEntreprise) data files
+Encadrant_Stage		NWL	Encadrant (idEncadrant) and Stage (idEncadrant)	New link between the Encadrant (idEncadrant) and Stage (idEncadrant) data files
+Etudiant_Stage		NWL	Etudiant (idEtudiant) and Stage (idEtudiant)	New link between the Etudiant (idEtudiant) and Stage (idEtudiant) data files
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)

@@ -1,4 +1,0 @@
-//MO003-004.TXT ANA00003 TO ANA00004
-departements		FIC-	departements	Data file deleted: departements
-etudiants		FIC-	etudiants	Data file deleted: etudiants
-roles		FIC-	roles	Data file deleted: roles

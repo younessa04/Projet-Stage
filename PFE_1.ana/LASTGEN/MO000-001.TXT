@@ -1,5 +1,0 @@
-//MO000-001.TXT ANA00000 TO ANA00001
-departements		NFI		new data file
-etudiants		NFI		new data file
-roles		NFI		new data file
-MyConnection1		CNX+		

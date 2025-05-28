@@ -1,3 +1,0 @@
-//MO007-008.TXT ANA00007 TO ANA00008
-Utilisateur		TAR	95	new record size: 95
-Utilisateur	phone	RUB+		phone is a new item

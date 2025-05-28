@@ -1,2 +1,5 @@
-//MO000-001.TXT ANA00000 TO ANA00001
-MyConnection1		CNX+		
+//MO002-003.TXT ANA00002 TO ANA00003
+tache		NFI		new data file
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Administrateur (idUtilisateur) data files
+Sujet_tache		NWL	Sujet (idSujet) and tache (idSujet)	New link between the Sujet (idSujet) and tache (idSujet) data files
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)

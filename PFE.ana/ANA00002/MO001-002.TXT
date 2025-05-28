@@ -1,6 +1,61 @@
 //MO001-002.TXT ANA00001 TO ANA00002
-user		NFI		new data file
-MyConnection1		CNX+		
-MyConnection2		CNX+		
-MyConnection3		CNX+		
-MyConnection4		CNX+		
+Administrateur		NFI		new data file
+Association_Etudiant_Sujet		NFI		new data file
+Calendrier		NFI		new data file
+Departement		NFI		new data file
+Encadrant		NFI		new data file
+Entreprise		NFI		new data file
+Etudiant		NFI		new data file
+Etudiant_Groupe		NFI		new data file
+Messages		NFI		new data file
+OffreStage		NFI		new data file
+Rapport		NFI		new data file
+Statistique		NFI		new data file
+Sujet		NFI		new data file
+Utilisateur		NFI		new data file
+Administrateur		FIC-	Administrateur	Data file deleted: Administrateur
+Association_Etudiant_Sujet		FIC-	Association_Etudiant_Sujet	Data file deleted: Association_Etudiant_Sujet
+Calendrier		FIC-	Calendrier	Data file deleted: Calendrier
+Departement		FIC-	Departement	Data file deleted: Departement
+Encadrant		FIC-	Encadrant	Data file deleted: Encadrant
+Entreprise		FIC-	Entreprise	Data file deleted: Entreprise
+Etudiant		FIC-	Etudiant	Data file deleted: Etudiant
+Etudiant_Groupe		FIC-	Etudiant_Groupe	Data file deleted: Etudiant_Groupe
+Messages		FIC-	Messages	Data file deleted: Messages
+OffreStage		FIC-	OffreStage	Data file deleted: OffreStage
+Rapport		FIC-	Rapport	Data file deleted: Rapport
+Statistique		FIC-	Statistique	Data file deleted: Statistique
+Sujet		FIC-	Sujet	Data file deleted: Sujet
+Utilisateur		FIC-	Utilisateur	Data file deleted: Utilisateur
+Etudiant_Association_Etudiant_Sujet		NWL	Etudiant (idEtudiant) and Association_Etudiant_Sujet (idEtudiant)	New link between the Etudiant (idEtudiant) and Association_Etudiant_Sujet (idEtudiant) data files
+Sujet_Association_Etudiant_Sujet		NWL	Sujet (idSujet) and Association_Etudiant_Sujet (idSujet)	New link between the Sujet (idSujet) and Association_Etudiant_Sujet (idSujet) data files
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Administrateur (idUtilisateur) data files
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Etudiant (idUtilisateur) data files
+Departement_Etudiant		NWL	Departement (idDepartement) and Etudiant (idDepartement)	New link between the Departement (idDepartement) and Etudiant (idDepartement) data files
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)	New link between the Utilisateur (idUtilisateur) and Encadrant (idUtilisateur) data files
+Departement_Encadrant		NWL	Departement (idDepartement) and Encadrant (idDepartement)	New link between the Departement (idDepartement) and Encadrant (idDepartement) data files
+Sujet_Calendrier		NWL	Sujet (idSujet) and Calendrier (idSujet)	New link between the Sujet (idSujet) and Calendrier (idSujet) data files
+Etudiant_Etudiant_Groupe		NWL	Etudiant (idEtudiant) and Etudiant_Groupe (idEtudiant)	New link between the Etudiant (idEtudiant) and Etudiant_Groupe (idEtudiant) data files
+Departement_OffreStage		NWL	Departement (idDepartement) and OffreStage (idDepartement)	New link between the Departement (idDepartement) and OffreStage (idDepartement) data files
+Entreprise_OffreStage		NWL	Entreprise (idEntreprise) and OffreStage (idEntreprise)	New link between the Entreprise (idEntreprise) and OffreStage (idEntreprise) data files
+Sujet_Rapport		NWL	Sujet (idSujet) and Rapport (idSujet)	New link between the Sujet (idSujet) and Rapport (idSujet) data files
+Etudiant_Rapport		NWL	Etudiant (idEtudiant) and Rapport (idEtudiant)	New link between the Etudiant (idEtudiant) and Rapport (idEtudiant) data files
+Departement_Statistique		NWL	Departement (idDepartement) and Statistique (idDepartement)	New link between the Departement (idDepartement) and Statistique (idDepartement) data files
+Encadrant_Sujet		NWL	Encadrant (idEncadrant) and Sujet (idEncadrant)	New link between the Encadrant (idEncadrant) and Sujet (idEncadrant) data files
+Departement_Sujet		NWL	Departement (idDepartement) and Sujet (idDepartement)	New link between the Departement (idDepartement) and Sujet (idDepartement) data files
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Administrateur (idUtilisateur)
+Sujet_Association_Etudiant_Sujet		DEL	Sujet (idSujet) and Association_Etudiant_Sujet (idSujet)	Link deleted between Sujet (idSujet) and Association_Etudiant_Sujet (idSujet)
+Etudiant_Association_Etudiant_Sujet		DEL	Etudiant (idEtudiant) and Association_Etudiant_Sujet (idEtudiant)	Link deleted between Etudiant (idEtudiant) and Association_Etudiant_Sujet (idEtudiant)
+Sujet_Calendrier		DEL	Sujet (idSujet) and Calendrier (idSujet)	Link deleted between Sujet (idSujet) and Calendrier (idSujet)
+Departement_Encadrant		DEL	Departement (idDepartement) and Encadrant (idDepartement)	Link deleted between Departement (idDepartement) and Encadrant (idDepartement)
+Utilisateur_Encadrant		DEL	Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Encadrant (idUtilisateur)
+Departement_Etudiant		DEL	Departement (idDepartement) and Etudiant (idDepartement)	Link deleted between Departement (idDepartement) and Etudiant (idDepartement)
+Utilisateur_Etudiant		DEL	Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)	Link deleted between Utilisateur (idUtilisateur) and Etudiant (idUtilisateur)
+Etudiant_Etudiant_Groupe		DEL	Etudiant (idEtudiant) and Etudiant_Groupe (idEtudiant)	Link deleted between Etudiant (idEtudiant) and Etudiant_Groupe (idEtudiant)
+Departement_OffreStage		DEL	Departement (idDepartement) and OffreStage (idDepartement)	Link deleted between Departement (idDepartement) and OffreStage (idDepartement)
+Entreprise_OffreStage		DEL	Entreprise (idEntreprise) and OffreStage (idEntreprise)	Link deleted between Entreprise (idEntreprise) and OffreStage (idEntreprise)
+Sujet_Rapport		DEL	Sujet (idSujet) and Rapport (idSujet)	Link deleted between Sujet (idSujet) and Rapport (idSujet)
+Etudiant_Rapport		DEL	Etudiant (idEtudiant) and Rapport (idEtudiant)	Link deleted between Etudiant (idEtudiant) and Rapport (idEtudiant)
+Departement_Statistique		DEL	Departement (idDepartement) and Statistique (idDepartement)	Link deleted between Departement (idDepartement) and Statistique (idDepartement)
+Encadrant_Sujet		DEL	Encadrant (idEncadrant) and Sujet (idEncadrant)	Link deleted between Encadrant (idEncadrant) and Sujet (idEncadrant)
+Departement_Sujet		DEL	Departement (idDepartement) and Sujet (idDepartement)	Link deleted between Departement (idDepartement) and Sujet (idDepartement)
