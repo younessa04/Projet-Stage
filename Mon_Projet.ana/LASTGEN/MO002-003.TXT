@@ -1,0 +1,5 @@
+//MO002-003.TXT ANA00002 TO ANA00003
+Sujet		TAR	45	new record size: 45
+Sujet	idDomaine	NNR	domaine	CAUTION: domaine key renamed as idDomaine
+Sujet	idDomaine	CLEN*		item idDomaine is now a key
+Sujet	idDomaine	CNW	4-byte integer$Text Memo	item idDomaine has a new type: 4-byte integer
