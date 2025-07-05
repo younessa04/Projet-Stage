@@ -1,0 +1,11 @@
+//MO008-009.TXT ANA00008 TO ANA00009
+EvaluationPFE		NFI		nouveau fichier de données
+Utilisateur_Administrateur		NWL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		NWL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		NWL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Nouvelle liaison entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
+Encadrant_EvaluationPFE		NWL	Encadrant (idEncadrant) et EvaluationPFE (idEncadrant)	Nouvelle liaison entre les fichiers de données Encadrant (idEncadrant) et EvaluationPFE (idEncadrant)
+Etudiant_EvaluationPFE		NWL	Etudiant (idEtudiant) et EvaluationPFE (idEtudiant)	Nouvelle liaison entre les fichiers de données Etudiant (idEtudiant) et EvaluationPFE (idEtudiant)
+Sujet_EvaluationPFE		NWL	Sujet (idSujet) et EvaluationPFE (idSujet)	Nouvelle liaison entre les fichiers de données Sujet (idSujet) et EvaluationPFE (idSujet)
+Utilisateur_Administrateur		DEL	Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Administrateur (idUtilisateur)
+Utilisateur_Encadrant		DEL	Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Encadrant (idUtilisateur)
+Utilisateur_Etudiant		DEL	Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)	Liaison supprimée entre les fichiers de données Utilisateur (idUtilisateur) et Etudiant (idUtilisateur)
